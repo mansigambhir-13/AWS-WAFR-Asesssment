@@ -1,0 +1,793 @@
+Vonhaus  Cloud202 intro-20260210_183730-Meeting Transcript 
+
+10 February 2026, 01:07pm 
+
+25m 24s 
+
+ 
+Ashish Pandey started transcription 
+
+ 
+Ashish Pandey   0:03 
+and looking forward to the discussion. Yeah. 
+
+ 
+Naman Gupta   0:06 
+And he's the funding guy as well, so he converts the conversations into dollars and gets that money. 
+
+ 
+Mike Day   0:06 
+No problem. 
+
+ 
+Naman Gupta   0:14 
+What are you guys? 
+
+ 
+Mike Day   0:17 
+I'm Mike. I'm Mike. I'm the FD. I'm the one, the guy that Georgina originally contacted about will be interested in looking at our AI capabilities and gaps, etc. I've been with Domi Brands for eight months, so I'm still relatively new to the business. 
+
+ 
+Naman Gupta   0:18 
+Ohh, who's gonna start? 
+Nice. 
+
+ 
+Mike Day   0:38 
+But yeah, nice to meet you both. 
+
+ 
+Naman Gupta   0:40 
+Nice to meet you, sir. 
+
+ 
+Trevor Ward   0:42 
+Yeah. 
+
+ 
+James Russell   0:43 
+Yeah, I'm Jim Russell. I've been with the business for 12 years. Look after the operations piece, so everything from warehouse and fulfillment, customer service, inventory management, and more recently IT, which is why I'm on the call. 
+
+ 
+Mike Day   0:46 
+Yeah. 
+
+ 
+Naman Gupta   1:02 
+Nice, nice. 
+
+ 
+Trevor Ward   1:02 
+Hi, I'm Trevor, I'm the IT manager. I've been with the company just over three years now. 
+
+ 
+Naman Gupta   1:04 
+That. 
+Nice, nice to meet you. Whereabouts are you guys? I'm guessing you're spread out 'cause you are definitely in your home offices, right? 
+
+ 
+Trevor Ward   1:10 
+Cheers. 
+
+ 
+Mike Day   1:15 
+Yeah, yeah, the office is in Manchester, but every Tuesday and Friday we hybrid work, so at home every Tuesday and Friday. So we find that these are the days where we get our calls in, because in the office we're just doing back-to-back meetings all the time. So yeah. 
+
+ 
+Trevor Ward   1:27 
+Yeah. 
+
+ 
+Naman Gupta   1:28 
+I thought so. That's what I was telling us. She's that we've been hammered by, you know, request for calls on Tuesday and Wednesday, and I'm like, okay, fine. I get it. I get it. That's fine. That's fine. I love Manchester. It's been a while since I've been up for a month, but yeah. Great. So, do you want to tell us more about the business and yeah. 
+
+ 
+Trevor Ward   1:35 
+Yeah. 
+
+ 
+Mike Day   1:35 
+Haha. 
+
+ 
+Trevor Ward   1:38 
+Okay. 
+
+ 
+Mike Day   1:39 
+Yeah. 
+
+ 
+Naman Gupta   1:45 
+What are we talking about in terms of is it adopting AI? Do I have do you have a use case? Do you consume AWS? Anything that you're comfortable with? As I said, I will be sending an NDA and definitely not going into the business you guys are in. So. 
+
+ 
+James Russell   2:00 
+Yeah, I think that as an online retailer, I don't know if we've got a actual use case that we want to look at. I think we're in the, we're very early on the journey. We've been playing with a lot of tools, as people do, AI tools out the box and some are pretty cool, some are just 
+
+ 
+Mike Day   2:00 
+This is for one. 
+
+ 
+Naman Gupta   2:07 
+OKOK. 
+
+ 
+James Russell   2:19 
+you know, okay. I think for us, it's just someone to come and have a look and see what's possible using the systems we have. I was speaking to Trevor the week before last, and we were trying to think, you know, how could we use AI? What would be the best deployment of AI? And there wasn't one big silver bullet that said, right, let's 
+
+ 
+Naman Gupta   2:27 
+Yep. 
+
+ 
+Trevor Ward   2:31 
+Yeah. 
+
+ 
+James Russell   2:42 
+Do this, and it fixes 50% of our problems, and one of the things I've been reading into lately is kind of... 
+
+ 
+Trevor Ward   2:44 
+Yeah. 
+
+ 
+James Russell   2:50 
+like an army of agents. They were all doing little tasks, but cumulatively they actually give a lot of benefits. But again for us, it's just, it's so new and it's changing and it's exciting and what's possible, what are others doing? 
+
+ 
+Naman Gupta   2:52 
+Yeah. 
+
+ 
+Trevor Ward   2:58 
+Singh. 
+Yeah. 
+
+ 
+James Russell   3:09 
+How could we use it best with our current tech stack, and... 
+
+ 
+Naman Gupta   3:13 
+Yep. 
+
+ 
+Trevor Ward   3:15 
+Yeah. 
+
+ 
+James Russell   3:15 
+How? 
+
+ 
+Trevor Ward   3:16 
+Yeah, we have achieved a few things internally, like we've used Microsoft AI to process documents. So we buy things from China, for example, and there's a lot of shipping information. So those purchase orders, the documentation all comes through, is read by AI and that kind of stuff and compares to what the system 
+
+ 
+Naman Gupta   3:24 
+That. 
+Yeah. 
+
+ 
+Trevor Ward   3:36 
+says we should be having and just does all that checking for us. So that saved many man hours of works. So those are the kind of things we can look at. 
+
+ 
+Naman Gupta   3:42 
+Yeah. 
+
+ 
+Trevor Ward   3:46 
+I guess. 
+
+ 
+Naman Gupta   3:46 
+Yeah, I think, yeah, I think that those are very common use cases, and... 
+It actually makes me happy. So we've actually created a platform and Ashish is actually doing that right now because I told him. So if we build Qubitz. AI exactly for this, it is not a plug of our software. We are going to release that next month anyways. So Qubitz. AI basically is for customers who don't know how to start, where to start, what does the use case look like. And we've built our own proprietary. 
+
+ 
+Trevor Ward   4:00 
+I. 
+
+ 
+Naman Gupta   4:12 
+web crawler, we model the LLM, where you can then find use cases, create the architecture diagram, and then start building the solution, not web coding it, then test it, and then deploy it, all of that. So basically a better version of Loveable, and I know I'm speaking out really loud here, it's a $6 billion business. 
+At least evaluation, so that's what we can do. Ashish is doing that in the background right now, and we can show you certain use cases as food for thought, right? And it'll give you all the documentations as well as the architecture diagram, and then you can basically then customise it to your tech stack right now, but whilst he does that, so you guys at the base... 
+At the moment, what are your assets in the back? So are you using AWS for your tech stack in the back end or is it just Microsoft? 
+
+ 
+Trevor Ward   4:57 
+Okay. 
+No, we predominantly Microsoft with Azure, but all the Office 365 apps and subscriptions. We host our own website, but that's on Magento, which is an Adobe package, and that's hosted by a third party company that supports that for us because 
+
+ 
+Naman Gupta   5:08 
+Okay. 
+
+ 
+Trevor Ward   5:18 
+with development. Yeah, and other than that, we've just got internal servers for the current finance system, which is Microsoft to Dynamics NAV. 
+
+ 
+Naman Gupta   5:28 
+Yeah. 
+Oh man, so you've got nothing on AWS then? 
+
+ 
+Trevor Ward   5:33 
+No, not at the moment. 
+
+ 
+Naman Gupta   5:34 
+So, how come you ended up speaking to Georgina for any use case on AWS? 
+
+ 
+Mike Day   5:41 
+I don't, she just dropped me a note saying, um... 
+It was. I like to reach out to offer dominant brands of fully funded AI assessment, AI capabilities and gaps, find back user cases. Yeah, before we have a look and see what it is. 
+
+ 
+Naman Gupta   5:50 
+Yeah. 
+
+ 
+Trevor Ward   5:50 
+But. 
+
+ 
+Naman Gupta   5:53 
+OK. 
+
+ 
+Trevor Ward   5:55 
+Okay. 
+
+ 
+Naman Gupta   5:56 
+Okay, so all right, and I'm guessing you guys are happy with my, I have a huge bias, man. I did 12 years at Microsoft and three at AWS, so I don't know which one to pick, but since my business is focused on AWS, I'm guessing there's no need in terms of the backend info, you guys are happy with Microsoft, right? 
+
+ 
+Trevor Ward   5:56 
+Yeah. 
+Okay. 
+Yeah, yeah. It's only because we've not actually had anything in Azure at the moment in AWS. We've all been on premise servers and things like that. So 
+
+ 
+Naman Gupta   6:13 
+Yep. 
+Okay, and are you looking to migrate in the cloud or no, you're going to keep it on prem? 
+
+ 
+Trevor Ward   6:28 
+Um, we're migrating, yeah. 
+
+ 
+James Russell   6:30 
+We have talked about it. 
+
+ 
+Mike Day   6:32 
+Let's hope we love it. 
+
+ 
+Naman Gupta   6:33 
+You are talking about it. Okay. Shameless plug, of course, we do do that as well. That's the system integration business. That is my bread and butter. So migration, modernization, there is funding available for that as well. And I mean, I mean a lot of funding, which we can talk about and we are very transparent about this. Coming from AWS, happy to, you know, we know how to play the whole thing and make sure that it's, you know, 
+very well for you in terms of the cost as well. So well Architected Framework, you might know that's optimising your intra, migration, modernization, and then even building landing zones, cloud formations, all of that. That's something we do as a bread and butter. But we were known for AI and of course that is the trend and we were born in the AI kind of era. 
+started the company. And the thing that you see on screen is basically a proprietary software called Qubitz. AI. That's the domain which will launch partly next week, actually, this thing. What it's doing right there, just to explain it, is that's the web crawler. So we basically put in your domain and 
+You can put an AI prompt, we haven't, or you can actually attach a document or a use case, a white coding, whatever you want. For now, we've just used the domain in the background. And you can see all the logs in terms of the web scraping it's doing, right? So it picks up everything, everywhere where your company's mentioned in the most ethical way. And I have to say that because 
+We use Cloud and Anthropic was done, I believe, last month on the way they were switching their IPs. If you saw that, but this is an ethical web search. And you can also see the logs. So you can download it and make sure that you can see where the information has been logged from. And it has another 1 1/2 minutes. 
+to go. And this will then spin off 10 to 12 use cases, which we believe this is modelled on Cloud and the optimization we've done to show that which are the high impact, medium impact and low impact use cases you should be thinking about. So I'm hoping this gives us some food for thought and probably a straw man to work with. But whilst this does that, 
+And... 
+Apart from the documentation side of things, what about governance? What about the lovely taxation and tariffs that we are reading? So are these, did I touch enough there? Sorry. 
+
+ 
+Trevor Ward   8:41 
+Okay. 
+
+ 
+Naman Gupta   8:46 
+I mean, do you have all of that as automation? What is a process that you can automate you think using IT right now? AI? 
+
+ 
+Mike Day   8:54 
+So this is something we're going for at the moment. So we at the moment are putting in a brand new finance system, Sage and Tax, and we're speaking to a number of VAT and tax options we have that can become part of that package where we can start, because at the moment our tax and VAT is a complete manual process. 
+
+ 
+Naman Gupta   9:09 
+Yeah. 
+
+ 
+Mike Day   9:14 
+So looking at how can we quicken that or how can we use AI to make it a lot quicker. So we're speaking to a couple of different businesses at the moment on what can we use in partnership with Sage Intacct to, yeah. 
+
+ 
+Naman Gupta   9:14 
+Yeah. 
+Mm. 
+
+ 
+Trevor Ward   9:29 
+Streamline some of that, isn't it? Yeah, fix the manual. 
+
+ 
+Mike Day   9:29 
+Get data, yeah, yeah. 
+
+ 
+James Russell   9:33 
+I think as well, a lot of the AI, and we've looked for tools out the box, they don't really exist, is intelligent pricing management. So we sell, we've got 1000 products, we sell them on 26 different channels. 
+
+ 
+Naman Gupta   9:46 
+Yeah. 
+
+ 
+Mike Day   9:50 
+Yeah. 
+
+ 
+James Russell   9:53 
+And we're constantly manually monitoring what are the competitors doing? How do I want to respond to their price? Do I want to max, do I want to get the buy box on Amazon? Do I want to maintain position? Do I want to beat this competitor? 
+Of. 
+and then post that pricing to the various channels. So I think that would be a definite interest of competitor analysis, sort of pricing intelligence. 
+
+ 
+Naman Gupta   10:17 
+Yeah. 
+Yeah, yeah, I think that could be one for sure. What about a recommendation engine? So like Amazon does that. When you, if you shop on Amazon retail, I'm sure you've seen that. So you get a recommended product line. Do you guys do something like that right now? 
+
+ 
+James Russell   10:25 
+So. 
+We have plugins on Magento that kind of merchandise products specific to the user. 
+
+ 
+Naman Gupta   10:42 
+Okay. 
+
+ 
+Trevor Ward   10:50 
+We have our own products, so it's different to other Amazon sellers that could be like selling Adidas shoes for example. You could have 40 different people selling the same product, whereas all of ours is our own unique products. 
+
+ 
+Naman Gupta   10:50 
+Okay. 
+Yeah, no, I'm just going through that. I just recollected. I think I bought an oil filled radiator from you guys back in the day. 
+
+ 
+Mike Day   11:10 
+Yeah. 
+
+ 
+Naman Gupta   11:11 
+For sure. I have, I have. I did sell it before I relocated. So it brings back memories, man. Yeah, we can look at those use cases. So the reason I mentioned it, so I mean, we've built recommendation engines for, so the Ticketmaster equivalent in the Middle East is called PlatinumList. 
+
+ 
+Trevor Ward   11:12 
+Oh. 
+Okay, yeah. 
+
+ 
+Mike Day   11:17 
+OK. 
+
+ 
+Naman Gupta   11:30 
+It's something that we've kind of done for them. We've built a lot of AI agents as well, so you talked about pricing, so we've done that for governance and taxation is something we can look into that as well. But you mentioned integration with Sage, so we'll have to look at what options they have. But in terms of your CRM, 
+Do you have, you mentioned Dynamics, right? So have you looked into Copilot and any of the AI agent capabilities there? 
+
+ 
+James Russell   12:02 
+Very basic. 
+
+ 
+Trevor Ward   12:02 
+We've got an AI, yeah, sorry, Jim. 
+
+ 
+Naman Gupta   12:05 
+But. 
+
+ 
+James Russell   12:05 
+Sorry, very basic. I don't think we've done it as a company. I think individually we've looked at, you know, building agents to do little tasks. I use 
+You know what it's called? I've been off for a week, so I've forgotten everything. I've just told in the last 12 years. 
+
+ 
+Trevor Ward   12:20 
+Yeah. 
+
+ 
+Mike Day   12:20 
+No. 
+
+ 
+Naman Gupta   12:22 
+That's fine, that's fine, man. I hear it's pretty cold as well, so I can understand that. And last question. 
+
+ 
+Mike Day   12:22 
+Yeah. 
+
+ 
+Trevor Ward   12:22 
+Yeah. 
+
+ 
+James Russell   12:24 
+Yeah. 
+
+ 
+Ashish Pandey   12:28 
+I think use cases generated, Naman. 
+
+ 
+Naman Gupta   12:31 
+Yeah, I saw that. Thanks, Ashish. So before I get into these use cases, and we'd love to know your feedback if they're aligned, because this is 6 months worth of testing and, you know, kind of modeling. Have you spoken to Microsoft about AI use cases just to understand? Have they reached out or anything? 
+
+ 
+Ashish Pandey   12:32 
+Yeah. 
+
+ 
+Naman Gupta   12:50 
+Because you must have an account manager, I would imagine. 
+
+ 
+Trevor Ward   12:53 
+No, no, we go for a third party that manage our IT infrastructure and things like that. 
+
+ 
+James Russell   12:54 
+No. 
+
+ 
+Naman Gupta   13:00 
+Ohh, is that another part of your? 
+
+ 
+Trevor Ward   13:00 
+We've been invited to a call in the future. 
+
+ 
+Naman Gupta   13:05 
+I see, but you must have a partner for Dynamics, right? I used to be in Dynamics, by the way, so in the six years in the UK team. 
+
+ 
+Trevor Ward   13:11 
+Well, it's Microsoft Dynamics NAV Division, which is the finance system more than the CRM. Yeah, that's the NAV people or Node JS, I think it is, Node J4, sorry. Yeah. 
+
+ 
+Naman Gupta   13:15 
+Yeah. 
+Not for. 
+
+ 
+Trevor Ward   13:25 
+Yeah. 
+
+ 
+Naman Gupta   13:26 
+Yes, I don't know for, yeah, they've got a data centre up in the north. I've seen the data center. Was it in Derby or somewhere? But okay, that's fine. I was just understanding because I just wanted to see what your journey with Microsoft is so far and we are not basically overlapping anything or confusing it. So let's look at these and 
+
+ 
+Trevor Ward   13:43 
+Yeah. 
+
+ 
+Naman Gupta   13:45 
+Honestly, it'd be great to understand your feedback here as well, so... 
+At the back of the search, these are the use cases which, you know, our engine thinks that you should be thinking about. Anything that resonates, of course, happy to elaborate on the description. 
+
+ 
+James Russell   14:02 
+The pricing that I mentioned earlier is on there. 
+
+ 
+Naman Gupta   14:05 
+Yeah, it is on there, right? Okay. Scroll down, Ashish. Let's see. And we'll give you a report, by the way, after this call. And this is not where the engagement ends, by the way. This is just me testing our software, which we've spent more than a year building. We do build this end to end. 
+
+ 
+James Russell   14:07 
+Yeah. 
+
+ 
+Trevor Ward   14:08 
+Ohh. 
+
+ 
+Mike Day   14:08 
+Yeah. 
+
+ 
+James Russell   14:22 
+Yeah, they did the content generation as well. Bottom left is 1 we've spoke about internally. The other one we're looking at is with a company called Connex AI, who you can imagine we've got multiple e-mail addresses, hundreds of customers emailing us every day, and their software kind of reads those emails. 
+
+ 
+Naman Gupta   14:25 
+Yeah, OK. 
+
+ 
+Mike Day   14:28 
+Yeah. 
+
+ 
+Naman Gupta   14:34 
+Okay. 
+
+ 
+James Russell   14:43 
+and responds accordingly. So yeah, there's that type of thing. 
+
+ 
+Naman Gupta   14:43 
+Okay. 
+Okay. 
+Yeah, so I mean, see, we can always, this is not limited to the use cases that we you see on the screen right now, but this is just something, as I said, we build, and I'm just testing it whilst you know you guys have exactly the problem that we are trying to solve right now, and we'll show you the report at the back of it, right? What it does, any other individual use cases, we will have that call in the... 
+in the next, we'll have that discussion in the next call, right? So, but for now, let's pick one and see if this makes any sense for you. And we'll share the report. 
+And I think what we should do is we can sign an NDA at the back of the call, as I said, that's how it works. And then if you guys are open for a deeper dive call next week, I can bring along Lucky and the team and then we can basically pinpoint a use case and see what's the most relevant for you. The other thing which we also do in a true AWS way is we... 
+do a working backwards exercise. What that means is that what is your pain point and what does it cater towards? If it's a customer pain point, what's your customer profile and all of that kind of stuff. And it helps us pinpoint the main business value, right? Getting the most out of that use case or the product build. 
+Just want to get your feedback here. So for this solution, what we've done here is we've basically created this as a platform where all three of you are stakeholders, I believe, here, and you would have more in the company. So you can basically come together, invite your stakeholders in the company, and then you can rate it and comment it in a social media way or whatever. And basically, 
+come out of this as unanimous decision that this is the use case we want to work on straight away, right? As we are brainstorming it. So let's pick up the pricing one, Ashish, and let's go to the next one. 
+
+ 
+James Russell   16:28 
+Yeah. 
+
+ 
+Trevor Ward   16:29 
+Okay. 
+
+ 
+Naman Gupta   16:34 
+At the next stage, so let's go to the artefacts and generate the report. 
+
+ 
+Ashish Pandey   16:39 
+Yeah, sure. 
+
+ 
+Naman Gupta   16:40 
+Thank you. 
+So here what we've done is now you've gone for no idea to having a use case to having a discovery report, plus we've embedded GPT on the side. Again, we model it, but you can then move around the report as you want to. You can question it, transform it, change it, you know, ask for the references it's put up on. We will share the copy of this to you free of cost. Don't worry. 
+And I just want to understand from your feedback if this is useful for you right now, right? 
+
+ 
+James Russell   17:12 
+It's definitely a talking point for us, yeah. 
+
+ 
+Mike Day   17:13 
+Yeah, absolutely. 
+
+ 
+Naman Gupta   17:14 
+Right. 
+
+ 
+Trevor Ward   17:14 
+Yeah, opens up some talking points, yeah. 
+
+ 
+Naman Gupta   17:16 
+Okay, brilliant. Thank you very much for that. Ashish, let's put that into a PPT. So this is 18 months of hard work, guys. Honestly, you've got no idea how happy I feel. This is the bet I took when I left my company, when I left AWS, basically. 
+
+ 
+Ashish Pandey   17:22 
+Yeah. 
+
+ 
+Trevor Ward   17:30 
+Yeah. 
+
+ 
+James Russell   17:30 
+Okay. 
+
+ 
+Naman Gupta   17:35 
+And here what we do is, so once you've decided that, okay, fine, this is the discovery report, you are happy with the document, you can convert that into a PowerPoint to then present it to the board and get the approvals for the budget, right? Makes your life easier, I'm guessing, as IT managers, Trevor, so you can go and get the buy-in and get the budget and maybe a headcount. 
+Right. So this will convert into a PPT in a second. 
+
+ 
+Trevor Ward   17:55 
+Yeah. 
+
+ 
+Naman Gupta   18:04 
+I can go through the report here. 
+I think there was a there's a risk section as well, right Ashish? 
+
+ 
+Ashish Pandey   18:10 
+Yash. 
+
+ 
+Naman Gupta   18:11 
+Yeah, maybe just go on that. 
+Was to generate the PPT. 
+Yeah, so most vendors when you speak to, right, and my background is managing partners, so they usually just build all of this stuff offline and then, you know, show that that's the capability. What we wanted to do is we wanted to show this as the portfolio of what our capability is in-house of building a platform like this. 
+
+ 
+Mike Day   18:38 
+You. 
+
+ 
+Naman Gupta   18:42 
+and then give you the trust that, you know, whichever use case you pick, whether from this or when we have the next call, that we can build that solution for you. And that's basically the competency we bring on to the table and the reason we've been selected by AWS for this. Here's the BPT version of it. We can just quickly skim through it. Again, we'll send you a copy of this. 
+It's basically a document transformed into BPT, but with the right formation documents, sorry, the content as well as the format. 
+Do you want to drive through that, Ashish? 
+and then create the diagram as well. 
+Aftab. 
+
+ 
+Mike Day   19:23 
+Oh, that was quick. You start doing my board slides for me. 
+
+ 
+Naman Gupta   19:26 
+It is, right? So here's the game plan, right? So here's the idea. So imagine there are so many customers who don't know where to start, how to start, what does it look like? You can select all of these use cases here, by the way. So if at one time, you know, Trevor comes in and says, you know what, now scrap this, we want to go to the next one, you can just go to the drop down. You don't have to do the exercise again, because firstly, it costs me $6 every time we do this. 
+
+ 
+Trevor Ward   19:26 
+Yeah. 
+
+ 
+Naman Gupta   19:47 
+And secondly, it makes your life easier with the dropdown to just go and select the doc, right? And you're right into this. But we don't stop there, right? So you've gone from no idea to having a idea with the buy-in of your stakeholders, right? Along with the discovery report and the PPT, which you can go to the board and get the funding and the headcount. 
+
+ 
+Trevor Ward   19:50 
+Okay. 
+
+ 
+Mike Day   19:52 
+Yeah. 
+
+ 
+Naman Gupta   20:07 
+Now let's say you got all of that in place and now you guys got, you know what, we need to build the architecture plan, right? How does that integrate with my CRM? Where do I start? What does my stack look like? Okay, so that's the next step where. 
+We should come up with a diagram in a few minutes, hopefully. And that should complete the full circle from going from no idea to how you start building. 
+Ashish, you can run through the PPTs. You've done that, right? Yeah. 
+Yeah, so that's the PPT version of it. But you will have an intuitive architecture diagram of how to build this solution. And what does the tech stack look like? So it just takes a few seconds, sorry. 
+
+ 
+Mike Day   20:51 
+Ajay. 
+
+ 
+Naman Gupta   20:58 
+Yeah, any any feedback you have which would that will help if you think this just this journey of 15 minutes, you know. 
+
+ 
+James Russell   21:05 
+Well, it's great. It's like when I ask AI to create me a presentation, it doesn't look like this. 
+
+ 
+Mike Day   21:11 
+No, it doesn't. Do I do it at all? 
+
+ 
+Trevor Ward   21:12 
+Haha. 
+
+ 
+Naman Gupta   21:14 
+Right, yeah, but imagine, so I'm sure you guys have heard of Lovable, or you've used Lovable and cursors and all of that, right? But that's a clean slate, right? So where do you start with? You keep prompting, okay, what should I think about which use case? What if an idea was, what if we give you a structured way of moving along the pipeline, right? And have... 
+a contained environment with just toggles and drop downs to end up with something tangible in 15 minutes rather than, it's like the Netflix thing, right? I forgot the decision making thing. You turn on Netflix and for half an hour you're just browsing, you don't know what to, where to start, what to watch, right? The decision paradox, I think it's called the theory. 
+Right. So that's what we're doing. And hence, as I said, I was shooting out loud that, you know, we want to be in that AI enrichment space along with those lovables and everything, but in a more contained environment. So whilst it's generating, I hope it does in a second because I know the team's building it. So we're going to launch this side of the platform next week, actually. 
+We're just going through certain security stuff. But we don't stop here. So the next stage for any techie right now is, oh, why don't we go to lovable and start by coding this out, right? But that doesn't really help, does it? Because live coding still requires a lot of back end stuff. So this will then throw us into a control hub. You start designing your software right there. 
+the exact use case. There is a test bed. You can test all the features and correct it and rectify it all of that. And then you click deploy and we use of course agents and agentic AI to make sure that it just deploys in your AWS account. 
+That's the full journey. And you've gone from nothing to something, potentially in a few hours or maybe a couple of days, depends on, of course, your data sources, data sets, and all of that kind of stuff. 
+And that launches next month, so... 
+That's a capability. But for now, again, just being absolutely honest with you guys. So what we'll do is, in the next call, we can either pick up one of these use cases. If not, we will do exactly the same thing offline. If you have a use case that's missing from here, we'll create the doc for you, and then we will start creating it offline. 
+
+ 
+Mike Day   23:03 
+Okay. 
+
+ 
+Naman Gupta   23:23 
+Right, but just showing you the capability that we have the skill set to build it and put that into production for you. 
+
+ 
+Mike Day   23:32 
+Okay. 
+
+ 
+Trevor Ward   23:33 
+Ohh, right. 
+
+ 
+Naman Gupta   23:33 
+Yeah, was that helpful? So I guess in terms of next steps, we'll send you the NDA. Please have a look. Once ready, you can sign it. It'll be a DocuSign link from Ashish. So please have a look. Who should we send that to? Is that going to be Michael? 
+
+ 
+James Russell   23:34 
+Yeah, cool. 
+
+ 
+Mike Day   23:49 
+If you turn it to me, me and Jim, keep, I think keep me and Jim. Trevor will be running the IT and spending a lot of money in the background. 
+
+ 
+Naman Gupta   23:51 
+Okay. 
+
+ 
+Trevor Ward   23:57 
+Yes. 
+
+ 
+Naman Gupta   23:57 
+Okay, that's fine. And then you can let us know what time works for you next week, right? Because I genuinely am excited. I mean, I've used you guys. So again, I have that soft corner where, you know, being a customer, it would be great if we can do something for you. I think it'd be amazing. Lucky's based in the UK, by the way, so I'm sure he's used you guys as well for his gardening tools. 
+
+ 
+James Russell   23:59 
+Mhm. 
+
+ 
+Mike Day   23:59 
+No. 
+
+ 
+Trevor Ward   24:15 
+Excellent. 
+
+ 
+Mike Day   24:15 
+So the question asked before, I just wondered why would Georgina choose us if we weren't on the Cloud? What would there be any reason why? We would just because... 
+
+ 
+Naman Gupta   24:16 
+So... 
+Yeah. 
+I don't know, probably either you guys have an AWS account, right? You must have got an AWS account, no? Yes. Yeah, so you were in that list and you probably logged something or you played around with something or when you created that account, I think you must be in that mailing list. So I think where you guys sit is the tail end of SMB, as they call it, and her job is basically to just... 
+
+ 
+Mike Day   24:30 
+I think we do. 
+Okay. 
+
+ 
+Naman Gupta   24:43 
+Bang out those emails, and, as I said, that keeps us busy every day, which is a good problem to have, but yeah, I'm glad we are here, to be honest with you, and you know for us, for us, it's amazing. No, that's great. We'll share the documents with you offline, plus ask you for your time for next week, guys. I think it'll be amazing to have a call with you and Lucky. 
+
+ 
+Mike Day   24:53 
+That's great, thank you. Thank you for your time. 
+
+ 
+Naman Gupta   25:02 
+discuss this further and a separate e-mail will be for the NDA to you, Mike, so you can have a look. Please let us know if you have any questions. All right. Appreciate the time, bud. Thank you very much. Speak soon. Thank you. Thanks. Bye. 
+
+ 
+Mike Day   25:07 
+Defugo. 
+
+ 
+Trevor Ward   25:09 
+Right. 
+
+ 
+Mike Day   25:10 
+Brilliant. Have a great day and thanks for your time. Thank you both. Cheers guys. Thank you so much. 
+
+ 
+James Russell   25:10 
+Great. 
+Thank you very much. 
+
+ 
+Trevor Ward   25:13 
+Cheers. Sounds interesting. Great. Bye bye. 
+
+ 
+Mike Day   25:14 
+Bye, bye, bye, mate. 
+
+ 
+Ashish Pandey stopped transcription 
